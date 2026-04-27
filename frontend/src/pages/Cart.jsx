@@ -1,6 +1,8 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import { FaTrash, FaPlus, FaMinus } from "react-icons/fa6";
+import Delete from "@mui/icons-material/Delete";
+import Add from "@mui/icons-material/Add";
+import Remove from "@mui/icons-material/Remove";
 import { useStore } from "../context/store";
 
 const Cart = () => {
@@ -66,7 +68,7 @@ const Cart = () => {
                     }
                     className="text-red-500 hover:text-red-700"
                   >
-                    <FaTrash />
+                    <Delete />
                   </button>
                   <div className="flex items-center gap-2">
                     <button
@@ -80,7 +82,7 @@ const Cart = () => {
                       }
                       className="p-1 hover:bg-white rounded"
                     >
-                      <FaMinus className="text-sm" />
+                      <Remove fontSize="small" />
                     </button>
                     <span className="w-8 text-center font-bold">
                       {item.quantity}
@@ -96,7 +98,7 @@ const Cart = () => {
                       }
                       className="p-1 hover:bg-white rounded"
                     >
-                      <FaPlus className="text-sm" />
+                      <Add fontSize="small" />
                     </button>
                   </div>
                 </div>

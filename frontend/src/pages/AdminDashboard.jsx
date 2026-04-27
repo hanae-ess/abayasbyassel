@@ -3,7 +3,10 @@ import { useNavigate } from "react-router-dom";
 import { useStore } from "../context/store";
 import { getOrderStats, getUserStats, getAllOrders, getAllUsers } from "../services/api";
 import toast from "react-hot-toast";
-import { FaBox, FaUsers, FaShoppingCart, FaDollarSign } from "react-icons/fa6";
+import Inventory2 from "@mui/icons-material/Inventory2";
+import People from "@mui/icons-material/People";
+import ShoppingCart from "@mui/icons-material/ShoppingCart";
+import AttachMoney from "@mui/icons-material/AttachMoney";
 
 const AdminDashboard = () => {
   const navigate = useNavigate();
@@ -136,7 +139,7 @@ const AdminDashboard = () => {
                       {stats.orders?.totalOrders || 0}
                     </p>
                   </div>
-                  <FaShoppingCart className="text-4xl text-accent opacity-50" />
+                  <ShoppingCart className="text-4xl text-accent opacity-50" />
                 </div>
               </div>
 
@@ -148,7 +151,7 @@ const AdminDashboard = () => {
                       ${(stats.orders?.totalRevenue || 0).toFixed(2)}
                     </p>
                   </div>
-                  <FaDollarSign className="text-4xl text-accent opacity-50" />
+                  <AttachMoney className="text-4xl text-accent opacity-50" />
                 </div>
               </div>
 
@@ -160,7 +163,7 @@ const AdminDashboard = () => {
                       {stats.users?.totalUsers || 0}
                     </p>
                   </div>
-                  <FaUsers className="text-4xl text-accent opacity-50" />
+                  <People className="text-4xl text-accent opacity-50" />
                 </div>
               </div>
 
@@ -172,7 +175,7 @@ const AdminDashboard = () => {
                       {stats.users?.adminUsers || 0}
                     </p>
                   </div>
-                  <FaBox className="text-4xl text-accent opacity-50" />
+                  <Inventory2 className="text-4xl text-accent opacity-50" />
                 </div>
               </div>
             </div>

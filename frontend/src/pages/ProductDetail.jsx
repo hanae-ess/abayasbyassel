@@ -1,6 +1,8 @@
 import React, { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
-import { FaStar, FaShoppingCart } from "react-icons/fa6";
+import Star from "@mui/icons-material/Star";
+import StarBorder from "@mui/icons-material/StarBorder";
+import ShoppingCart from "@mui/icons-material/ShoppingCart";
 import { getProduct } from "../services/api";
 import { useStore } from "../context/store";
 import toast from "react-hot-toast";
@@ -91,14 +93,11 @@ const ProductDetail = () => {
             {/* Rating */}
             <div className="flex items-center gap-2 mb-6">
               <div className="flex text-yellow-400">
-                {[...Array(5)].map((_, i) => (
-                  <FaStar
-                    key={i}
-                    className={
-                      i < Math.round(product.rating) ? "fill-current" : ""
-                    }
-                  />
-                ))}
+                {[...Array(5)].map((_, i) =>
+                  i < Math.round(product.rating)
+                    ? <Star key={i} />
+                    : <StarBorder key={i} />
+                )}
               </div>
               <span className="text-gray-600">
                 ({product.reviews?.length || 0} reviews)
@@ -208,7 +207,7 @@ const ProductDetail = () => {
               disabled={product.stock === 0}
               className="btn btn-primary w-full py-3 text-lg flex items-center justify-center gap-2 disabled:opacity-50"
             >
-              <FaShoppingCart /> Add to Cart
+              <ShoppingCart /> Add to Cart
             </button>
           </div>
         </div>

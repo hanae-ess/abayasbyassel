@@ -1,6 +1,10 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
-import { FaShoppingCart, FaUser, FaBars, FaXmark, FaSearch } from "react-icons/fa6";
+import ShoppingCart from "@mui/icons-material/ShoppingCart";
+import Person from "@mui/icons-material/Person";
+import Menu from "@mui/icons-material/Menu";
+import Close from "@mui/icons-material/Close";
+import Search from "@mui/icons-material/Search";
 import { useStore } from "../context/store";
 
 const Header = () => {
@@ -37,10 +41,10 @@ const Header = () => {
         {/* Right Actions */}
         <div className="flex items-center gap-4">
           <button className="p-2 hover:bg-dark rounded-lg transition">
-            <FaSearch size={20} />
+            <Search fontSize="small" />
           </button>
           <Link to="/cart" className="relative p-2 hover:bg-dark rounded-lg transition">
-            <FaShoppingCart size={20} />
+            <ShoppingCart fontSize="small" />
             {cartTotal > 0 && (
               <span className="absolute -top-2 -right-2 bg-accent text-primary rounded-full w-6 h-6 flex items-center justify-center text-xs font-bold">
                 {cartTotal}
@@ -49,7 +53,7 @@ const Header = () => {
           </Link>
           {isAuthenticated ? (
             <Link to="/account" className="p-2 hover:bg-dark rounded-lg transition">
-              <FaUser size={20} />
+              <Person fontSize="small" />
             </Link>
           ) : (
             <Link to="/login" className="btn btn-accent text-sm">
@@ -62,7 +66,7 @@ const Header = () => {
             onClick={() => setIsMenuOpen(!isMenuOpen)}
             className="md:hidden p-2"
           >
-            {isMenuOpen ? <FaXmark size={24} /> : <FaBars size={24} />}
+            {isMenuOpen ? <Close /> : <Menu />}
           </button>
         </div>
       </div>

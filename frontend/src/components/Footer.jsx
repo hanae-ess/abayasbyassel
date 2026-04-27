@@ -1,6 +1,11 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import { FaFacebook, FaInstagram, FaTwitter, FaPhone, FaEnvelope } from "react-icons/fa6";
+import Facebook from "@mui/icons-material/Facebook";
+import Instagram from "@mui/icons-material/Instagram";
+import Twitter from "@mui/icons-material/Twitter";
+import Phone from "@mui/icons-material/Phone";
+import Email from "@mui/icons-material/Email";
+import LocationOn from "@mui/icons-material/LocationOn";
 
 const Footer = () => {
   return (
@@ -74,13 +79,13 @@ const Footer = () => {
             <h4 className="font-bold text-accent mb-4">Contact Us</h4>
             <ul className="space-y-3 text-sm text-gray-300">
               <li className="flex items-center gap-2">
-                <FaPhone /> +1 (555) 000-0000
+                <Phone /> +1 (555) 000-0000
               </li>
               <li className="flex items-center gap-2">
-                <FaEnvelope /> info@abayasbyassel.com
+                <Email /> info@abayasbyassel.com
               </li>
               <li className="flex items-center gap-2">
-                <FaMapMarkerAlt /> New York, USA
+                <LocationOn /> New York, USA
               </li>
             </ul>
           </div>
@@ -90,13 +95,13 @@ const Footer = () => {
         <div className="border-t border-gray-700 pt-8 flex flex-col md:flex-row items-center justify-between">
           <div className="flex gap-4 mb-4 md:mb-0">
             <a href="#" className="text-accent hover:text-white transition">
-              <FaFacebook size={24} />
+              <Facebook />
             </a>
             <a href="#" className="text-accent hover:text-white transition">
-              <FaInstagram size={24} />
+              <Instagram />
             </a>
             <a href="#" className="text-accent hover:text-white transition">
-              <FaTwitter size={24} />
+              <Twitter />
             </a>
           </div>
           <p className="text-gray-400 text-sm">

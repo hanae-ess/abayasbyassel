@@ -1,5 +1,10 @@
 import React, { useState } from "react";
-import { FaPhone, FaEnvelope, FaMapMarkerAlt, FaFacebook, FaInstagram, FaTwitter } from "react-icons/fa6";
+import Phone from "@mui/icons-material/Phone";
+import Email from "@mui/icons-material/Email";
+import LocationOn from "@mui/icons-material/LocationOn";
+import Facebook from "@mui/icons-material/Facebook";
+import Instagram from "@mui/icons-material/Instagram";
+import Twitter from "@mui/icons-material/Twitter";
 import toast from "react-hot-toast";
 
 const Contact = () => {
@@ -87,7 +92,7 @@ const Contact = () => {
             <h2 className="text-2xl font-bold mb-6">Get in Touch</h2>
             <div className="space-y-8">
               <div className="flex gap-4">
-                <FaPhone className="text-accent text-2xl flex-shrink-0 mt-1" />
+                <Phone className="text-accent flex-shrink-0 mt-1" style={{ fontSize: 28 }} />
                 <div>
                   <h3 className="font-bold mb-1">Phone</h3>
                   <p className="text-gray-600">+1 (555) 000-0000</p>
@@ -96,7 +101,7 @@ const Contact = () => {
               </div>
 
               <div className="flex gap-4">
-                <FaEnvelope className="text-accent text-2xl flex-shrink-0 mt-1" />
+                <Email className="text-accent flex-shrink-0 mt-1" style={{ fontSize: 28 }} />
                 <div>
                   <h3 className="font-bold mb-1">Email</h3>
                   <p className="text-gray-600">info@abayasbyassel.com</p>
@@ -105,7 +110,7 @@ const Contact = () => {
               </div>
 
               <div className="flex gap-4">
-                <FaMapMarkerAlt className="text-accent text-2xl flex-shrink-0 mt-1" />
+                <LocationOn className="text-accent flex-shrink-0 mt-1" style={{ fontSize: 28 }} />
                 <div>
                   <h3 className="font-bold mb-1">Address</h3>
                   <p className="text-gray-600">123 Fashion Street</p>
@@ -118,13 +123,13 @@ const Contact = () => {
                 <h3 className="font-bold mb-4">Follow Us</h3>
                 <div className="flex gap-4">
                   <a href="#" className="text-accent text-2xl hover:text-primary transition">
-                    <FaFacebook />
+                    <Facebook />
                   </a>
                   <a href="#" className="text-accent text-2xl hover:text-primary transition">
-                    <FaInstagram />
+                    <Instagram />
                   </a>
                   <a href="#" className="text-accent text-2xl hover:text-primary transition">
-                    <FaTwitter />
+                    <Twitter />
                   </a>
                 </div>
               </div>

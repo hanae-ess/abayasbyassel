@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { FaChevronRight } from "react-icons/fa6";
+import ChevronRight from "@mui/icons-material/ChevronRight";
 import ProductCard from "../components/ProductCard";
 import { getAllProducts } from "../services/api";
 
@@ -75,7 +75,7 @@ const Home = () => {
 
           <div className="flex justify-center mt-12">
             <Link to="/shop" className="btn btn-outline flex items-center gap-2">
-              View All <FaChevronRight />
+              View All <ChevronRight />
             </Link>
           </div>
         </div>

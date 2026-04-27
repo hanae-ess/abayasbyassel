@@ -1,5 +1,8 @@
 import React from "react";
-import { FaStar, FaShoppingCart, FaHeart } from "react-icons/fa6";
+import Star from "@mui/icons-material/Star";
+import StarBorder from "@mui/icons-material/StarBorder";
+import ShoppingCart from "@mui/icons-material/ShoppingCart";
+import Favorite from "@mui/icons-material/Favorite";
 import { Link } from "react-router-dom";
 import { useStore } from "../context/store";
 import toast from "react-hot-toast";
@@ -27,7 +30,7 @@ const ProductCard = ({ product }) => {
           className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
         />
         <button className="absolute top-4 right-4 bg-white p-2 rounded-full shadow-lg hover:bg-accent transition-colors">
-          <FaHeart className="text-red-500" />
+          <Favorite className="text-red-500" />
         </button>
       </div>
       <div className="p-4">
@@ -38,12 +41,11 @@ const ProductCard = ({ product }) => {
         </Link>
         <div className="flex items-center gap-2 my-2">
           <div className="flex text-yellow-400">
-            {[...Array(5)].map((_, i) => (
-              <FaStar
-                key={i}
-                className={i < Math.round(product.rating) ? "fill-current" : ""}
-              />
-            ))}
+            {[...Array(5)].map((_, i) =>
+              i < Math.round(product.rating)
+                ? <Star key={i} />
+                : <StarBorder key={i} />
+            )}
           </div>
           <span className="text-sm text-gray-500">({product.reviews?.length || 0})</span>
         </div>
@@ -82,7 +84,7 @@ const ProductCard = ({ product }) => {
           onClick={handleAddToCart}
           className="btn btn-primary w-full flex items-center justify-center gap-2"
         >
-          <FaShoppingCart /> Add to Cart
+          <ShoppingCart /> Add to Cart
         </button>
       </div>
     </div>

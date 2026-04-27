@@ -1,5 +1,7 @@
 import React from "react";
-import { FaMission, FaHeart, FaGlobe } from "react-icons/fa6";
+import Flag from "@mui/icons-material/Flag";
+import Favorite from "@mui/icons-material/Favorite";
+import Public from "@mui/icons-material/Public";
 
 const About = () => {
   return (
@@ -39,21 +41,21 @@ const About = () => {
           <h2 className="text-3xl font-bold text-center mb-12">Our Values</h2>
           <div className="grid md:grid-cols-3 gap-8">
             <div className="bg-white p-8 rounded-lg text-center">
-              <FaHeart className="text-4xl text-accent mx-auto mb-4" />
+              <Favorite className="text-4xl text-accent mx-auto mb-4" />
               <h3 className="text-xl font-bold mb-3">Quality</h3>
               <p className="text-gray-600">
                 We never compromise on the quality of materials and craftsmanship.
               </p>
             </div>
             <div className="bg-white p-8 rounded-lg text-center">
-              <FaMission className="text-4xl text-accent mx-auto mb-4" />
+              <Flag className="text-4xl text-accent mx-auto mb-4" />
               <h3 className="text-xl font-bold mb-3">Authenticity</h3>
               <p className="text-gray-600">
                 Every design honors Islamic traditions while embracing modern fashion.
               </p>
             </div>
             <div className="bg-white p-8 rounded-lg text-center">
-              <FaGlobe className="text-4xl text-accent mx-auto mb-4" />
+              <Public className="text-4xl text-accent mx-auto mb-4" />
               <h3 className="text-xl font-bold mb-3">Community</h3>
               <p className="text-gray-600">
                 We believe in building a community of confident, stylish women.
